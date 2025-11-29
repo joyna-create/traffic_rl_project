@@ -1,0 +1,34 @@
+🎯 Deep Reinforcement Learning for Smart Traffic Control
+This project uses Deep Q-Learning (DQN) to control a roundabout traffic signal.
+It learns when to give NS or EW green lights to reduce total congestion.
+
+🚦 Features
+Advanced roundabout simulation (Pygame)
+Two-lane animation
+Pedestrians
+Yellow-phase transitions
+Real-time DQN decisions
+Speed control (0.5× / 1× / 2×)
+
+🧠 Project Architecture
+Environment (traffic_env.py)
+DQN Agent (dqn_agent.py)
+Training Module (train_dqn.py)
+Visualization (pygame_sim_advanced.py)
+Model Storage (models/model.pth)
+Logs (CSV, graphs)
+
+🛠 Installation
+pip install -r requirements.txt
+
+📘 Training
+python train_dqn.py
+
+🎮 Run Simulation
+python pygame_sim_advanced.py
+Controls:
+1 → 0.5× slow motion
+2 → Normal speed
+3 → Fast forward
+ESC → Quit
+
